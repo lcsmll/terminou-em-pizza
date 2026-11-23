@@ -143,7 +143,7 @@
       ],
       "parcial": {
         "rotulo": "2026",
-        "texto": "até 14 de novembro"
+        "texto": "até 21 de novembro"
       },
       "referencia": null,
       "series": {
@@ -203,7 +203,7 @@
           11.07,
           12.35,
           12.76,
-          11.43
+          11.49
         ],
         "Eólica": [
           0.0,
@@ -232,7 +232,7 @@
           14.61,
           15.47,
           16.47,
-          14.99
+          14.88
         ],
         "Solar": [
           0.0,
@@ -261,7 +261,7 @@
           6.59,
           10.55,
           13.11,
-          14.83
+          14.88
         ]
       },
       "serie_da_fatia": {
@@ -297,9 +297,9 @@
         652.8,
         695.0,
         700.4,
-        619.8
+        634.6
       ],
-      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 14 de novembro.",
+      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 21 de novembro.",
       "fonte": {
         "nome": "ONS, Balanço de energia nos subsistemas",
         "url": "https://dados.ons.org.br/dataset/balanco-energia-subsistema"
@@ -543,13 +543,13 @@
     },
     "2026": {
       "mwh": {
-        "Hidráulica": 364090201.09299886,
-        "Térmicas (todas)": 70843880.35700032,
-        "Eólica": 92933939.68299997,
-        "Solar": 91932382.1459999
+        "Hidráulica": 372786976.5159986,
+        "Térmicas (todas)": 72917996.36800022,
+        "Eólica": 94438028.25099999,
+        "Solar": 94447556.96799985
       },
-      "ultimo_instante": "2026-11-14 23:00:00"
+      "ultimo_instante": "2026-11-21 23:00:00"
     }
   },
-  "atualizado_em": "2026-11-16"
+  "atualizado_em": "2026-11-23"
 }
