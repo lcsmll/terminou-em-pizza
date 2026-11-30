@@ -143,7 +143,7 @@
       ],
       "parcial": {
         "rotulo": "2026",
-        "texto": "até 21 de novembro"
+        "texto": "até 28 de novembro"
       },
       "referencia": null,
       "series": {
@@ -174,7 +174,7 @@
           67.73,
           61.63,
           57.66,
-          58.74
+          58.67
         ],
         "Térmicas (todas)": [
           5.79,
@@ -203,7 +203,7 @@
           11.07,
           12.35,
           12.76,
-          11.49
+          11.51
         ],
         "Eólica": [
           0.0,
@@ -232,7 +232,7 @@
           14.61,
           15.47,
           16.47,
-          14.88
+          14.89
         ],
         "Solar": [
           0.0,
@@ -261,7 +261,7 @@
           6.59,
           10.55,
           13.11,
-          14.88
+          14.93
         ]
       },
       "serie_da_fatia": {
@@ -297,9 +297,9 @@
         652.8,
         695.0,
         700.4,
-        634.6
+        649.9
       ],
-      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 21 de novembro.",
+      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 28 de novembro.",
       "fonte": {
         "nome": "ONS, Balanço de energia nos subsistemas",
         "url": "https://dados.ons.org.br/dataset/balanco-energia-subsistema"
@@ -543,13 +543,13 @@
     },
     "2026": {
       "mwh": {
-        "Hidráulica": 372786976.5159986,
-        "Térmicas (todas)": 72917996.36800022,
-        "Eólica": 94438028.25099999,
-        "Solar": 94447556.96799985
+        "Hidráulica": 381264060.73499805,
+        "Térmicas (todas)": 74807463.00600028,
+        "Eólica": 96734758.81400023,
+        "Solar": 97054740.77999964
       },
-      "ultimo_instante": "2026-11-21 23:00:00"
+      "ultimo_instante": "2026-11-28 23:00:00"
     }
   },
-  "atualizado_em": "2026-11-23"
+  "atualizado_em": "2026-11-30"
 }
