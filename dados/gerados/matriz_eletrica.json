@@ -1,18 +1,18 @@
 {
   "tema": "Matriz elétrica",
   "sabor": "Quattro Energie",
-  "periodo": "2026-10",
-  "periodo_nome": "outubro de 2026",
-  "total": 100.0,
+  "periodo": "2026-11",
+  "periodo_nome": "novembro de 2026",
+  "total": 99.99,
   "unidade": "%",
   "fonte": {
     "nome": "ONS, Geração por usina em base horária",
     "url": "https://dados.ons.org.br/dataset/geracao-usina-2"
   },
   "resumo": {
-    "energia_total_gwh": 62531.1,
-    "potencia_media_mwmed": 84047.2,
-    "renovaveis_pct": 88.07
+    "energia_total_gwh": 63087.4,
+    "potencia_media_mwmed": 87621.4,
+    "renovaveis_pct": 87.25
   },
   "fatias": [
     {
@@ -20,10 +20,10 @@
       "codigo": "hidráulica",
       "nome": "Hidráulica",
       "ingrediente": "Muçarela de búfala",
-      "valor": 54.41,
+      "valor": 55.52,
       "detalhe": {
-        "energia_gwh": 34021.3,
-        "potencia_media_mwmed": 45727.5
+        "energia_gwh": 35024.9,
+        "potencia_media_mwmed": 48645.7
       }
     },
     {
@@ -31,11 +31,11 @@
       "codigo": "solar",
       "nome": "Solar",
       "ingrediente": "Milho",
-      "valor": 17.62,
+      "valor": 17.7,
       "detalhe": {
-        "energia_gwh": 11019.9,
-        "potencia_media_mwmed": 14811.6,
-        "geracao_distribuida_pct": 66.78
+        "energia_gwh": 11169.3,
+        "potencia_media_mwmed": 15512.9,
+        "geracao_distribuida_pct": 67.94
       }
     },
     {
@@ -43,10 +43,10 @@
       "codigo": "eólica",
       "nome": "Eólica",
       "ingrediente": "Manjericão",
-      "valor": 16.04,
+      "valor": 14.03,
       "detalhe": {
-        "energia_gwh": 10028.3,
-        "potencia_media_mwmed": 13478.8
+        "energia_gwh": 8850.2,
+        "potencia_media_mwmed": 12292.0
       }
     },
     {
@@ -54,10 +54,10 @@
       "codigo": "gás_natural",
       "nome": "Gás natural",
       "ingrediente": "Cebola",
-      "valor": 5.85,
+      "valor": 6.13,
       "detalhe": {
-        "energia_gwh": 3656.7,
-        "potencia_media_mwmed": 4914.9
+        "energia_gwh": 3866.3,
+        "potencia_media_mwmed": 5369.8
       }
     },
     {
@@ -65,17 +65,17 @@
       "codigo": "outras_térmicas",
       "nome": "Outras térmicas",
       "ingrediente": "Pimenta calabresa",
-      "valor": 3.4,
+      "valor": 3.74,
       "detalhe": {
-        "energia_gwh": 2126.3,
-        "potencia_media_mwmed": 2857.9,
+        "energia_gwh": 2361.9,
+        "potencia_media_mwmed": 3280.5,
         "composicao_pct": {
-          "Outras Multi-Combustível": 67.17,
-          "Resíduos Industriais": 23.17,
-          "Biomassa": 5.96,
-          "Óleo Combustível": 2.65,
-          "Óleo Diesel": 0.78,
-          "Multi-Combustível Diesel/Óleo": 0.27
+          "Outras Multi-Combustível": 57.21,
+          "Resíduos Industriais": 23.26,
+          "Biomassa": 16.71,
+          "Óleo Combustível": 1.95,
+          "Óleo Diesel": 0.63,
+          "Multi-Combustível Diesel/Óleo": 0.24
         }
       }
     },
@@ -84,10 +84,10 @@
       "codigo": "nuclear",
       "nome": "Nuclear",
       "ingrediente": "Azeitona verde",
-      "valor": 1.61,
+      "valor": 1.54,
       "detalhe": {
-        "energia_gwh": 1009.4,
-        "potencia_media_mwmed": 1356.7
+        "energia_gwh": 973.5,
+        "potencia_media_mwmed": 1352.1
       }
     },
     {
@@ -95,15 +95,15 @@
       "codigo": "carvão",
       "nome": "Carvão",
       "ingrediente": "Azeitona preta",
-      "valor": 1.07,
+      "valor": 1.33,
       "detalhe": {
-        "energia_gwh": 669.4,
-        "potencia_media_mwmed": 899.7
+        "energia_gwh": 841.2,
+        "potencia_media_mwmed": 1168.4
       }
     }
   ],
   "pizzaiolo": {
-    "frase": "Em outubro de 2026, a fonte hidráulica gerou 54,4% da eletricidade do país. Água, sol e vento somaram 88,1%."
+    "frase": "Em novembro de 2026, a fonte hidráulica gerou 55,5% da eletricidade do país. Água, sol e vento somaram 87,2%."
   },
   "historico": [
     {
@@ -143,7 +143,7 @@
       ],
       "parcial": {
         "rotulo": "2026",
-        "texto": "até 28 de novembro"
+        "texto": "até 5 de dezembro"
       },
       "referencia": null,
       "series": {
@@ -174,7 +174,7 @@
           67.73,
           61.63,
           57.66,
-          58.67
+          58.58
         ],
         "Térmicas (todas)": [
           5.79,
@@ -232,7 +232,7 @@
           14.61,
           15.47,
           16.47,
-          14.89
+          14.91
         ],
         "Solar": [
           0.0,
@@ -261,7 +261,7 @@
           6.59,
           10.55,
           13.11,
-          14.93
+          15.01
         ]
       },
       "serie_da_fatia": {
@@ -297,9 +297,9 @@
         652.8,
         695.0,
         700.4,
-        649.9
+        664.8
       ],
-      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 28 de novembro.",
+      "nota": "No histórico do ONS as térmicas aparecem somadas: gás natural, carvão, nuclear, óleo e biomassa. A solar inclui a geração em telhados estimada pelo ONS. Em 2026, dados de 1º de janeiro até 5 de dezembro.",
       "fonte": {
         "nome": "ONS, Balanço de energia nos subsistemas",
         "url": "https://dados.ons.org.br/dataset/balanco-energia-subsistema"
@@ -543,13 +543,13 @@
     },
     "2026": {
       "mwh": {
-        "Hidráulica": 381264060.73499805,
-        "Térmicas (todas)": 74807463.00600028,
-        "Eólica": 96734758.81400023,
-        "Solar": 97054740.77999964
+        "Hidráulica": 389424235.22299755,
+        "Térmicas (todas)": 76487914.58400057,
+        "Eólica": 99122674.22000012,
+        "Solar": 99774818.31099962
       },
-      "ultimo_instante": "2026-11-28 23:00:00"
+      "ultimo_instante": "2026-12-05 23:00:00"
     }
   },
-  "atualizado_em": "2026-11-30"
+  "atualizado_em": "2026-12-07"
 }
